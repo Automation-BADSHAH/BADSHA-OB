@@ -4,28 +4,28 @@
   "symbols": {
     "AUDUSD": {
       "last_alerted_bar": "2026-12-08T09:45:00+05:30",
-      "last_run": "2026-12-08T12:37:01.156026+05:30",
+      "last_run": "2026-12-08T14:10:09.958692+05:30",
       "last_signal": "EXIT"
     },
     "EURUSD": {
       "last_alerted_bar": "2026-12-08T08:15:00+05:30",
-      "last_run": "2026-12-08T12:37:01.087953+05:30",
+      "last_run": "2026-12-08T14:10:09.679310+05:30",
       "last_signal": "EXIT"
     },
     "GBPUSD": {
       "last_alerted_bar": "2026-12-08T08:15:00+05:30",
-      "last_run": "2026-12-08T12:37:01.098292+05:30",
+      "last_run": "2026-12-08T14:10:09.689713+05:30",
       "last_signal": "EXIT"
     },
     "USDCAD": {
       "last_alerted_bar": "2026-12-08T08:15:00+05:30",
-      "last_run": "2026-12-08T12:37:01.166721+05:30",
-      "last_signal": "EXIT"
+      "last_run": "2026-12-08T14:10:09.968524+05:30",
+      "last_signal": "ENTRY"
     },
     "USDJPY": {
-      "last_alerted_bar": "2026-12-08T06:15:00+05:30",
-      "last_run": "2026-12-08T12:37:01.108463+05:30",
-      "last_signal": "EXIT"
+      "last_alerted_bar": "2026-12-08T07:15:00+05:30",
+      "last_run": "2026-12-08T14:10:09.947714+05:30",
+      "last_signal": "ENTRY"
     }
   }
 }
